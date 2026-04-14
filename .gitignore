@@ -1,0 +1,6 @@
+For_ESP/.pio
+For_ESP/.vscode/.browse.c_cpp.db*
+For_ESP/.vscode/c_cpp_properties.json
+For_ESP/.vscode/launch.json
+For_ESP/.vscode/ipch
+Controller/target
